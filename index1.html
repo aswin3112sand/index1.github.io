@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Layout</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons (for placeholder icon) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    /* Common style for placeholder boxes */
+    .box { background: #333; border-radius: 8px; }
+    .side-box { height: 500px; }
+    .search-box { height: 40px; }
+    .small-box { height: 120px; }
+    .big-box { height: 200px; }
+  </style>
+</head>
+<body class="bg-light">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-dark bg-dark">
+    <div class="container-fluid">
+      <!-- Left corner icon (replace later with your image/logo) -->
+      <i class="bi bi-github fs-3 text-white"></i>
+      <!-- Center title -->
+      <a class="navbar-brand mx-auto" href="#">GITHUB</a>
+    </div>
+  </nav>
+
+  <!-- Main container -->
+  <div class="container-fluid mt-4">
+    <div class="row">
+      
+      <!-- Left Column (Sidebar) -->
+      <div class="col-3">
+        <div class="box side-box d-flex justify-content-center align-items-center text-white">
+          <!-- Placeholder icon -->
+          <!--<i class="bi bi-person-circle fs-1"></i>-->
+        </div>
+      </div>
+
+      <!-- Right Column -->
+      <div class="col-9">
+        
+        <!-- Search bar -->
+        <div class="box search-box mb-4 d-flex align-items-center px-3 text-white">
+          Search
+        </div>
+        
+        <!-- 3 small boxes row -->
+        <div class="row mb-4">
+          <div class="col">
+            <div class="box small-box d-flex justify-content-center align-items-center text-white">
+             <!--<i class="bi bi-box"></i>-->
+            </div>
+          </div>
+          <div class="col">
+            <div class="box small-box d-flex justify-content-center align-items-center text-white">
+              <!--<i class="bi bi-box"></i>-->
+            </div>
+          </div>
+          <div class="col">
+            <div class="box small-box d-flex justify-content-center align-items-center text-white">
+             <!--<i class="bi bi-box"></i>-->
+            </div>
+          </div>
+        </div>
+
+        <!-- Big bottom box -->
+        <div class="box big-box d-flex justify-content-center align-items-center text-white">
+         <!--<i class="bi bi-window"></i>-->
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
